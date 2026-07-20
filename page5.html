@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Will You Be Mine?</title>
+
+<style>
+
+body{
+margin:0;
+background:linear-gradient(135deg,#ff0844,#ffb199);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:Georgia;
+text-align:center;
+color:white;
+overflow:hidden;
+}
+
+.container{
+max-width:800px;
+}
+
+button{
+padding:15px 40px;
+font-size:22px;
+margin:20px;
+border:none;
+border-radius:40px;
+cursor:pointer;
+}
+
+.yes{
+background:white;
+color:#ff0844;
+}
+
+.no{
+position:absolute;
+background:black;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>💍 My Beautiful Love 💍</h1>
+
+<h2>"Every love story has a question... this is ours."</h2>
+
+<p>
+
+From the moment you walked into my life,
+you became the reason behind my happiest smiles.
+
+You've made ordinary days extraordinary.
+
+You've turned dreams into reality.
+
+You've become the person I want beside me through every sunrise,
+every sunset,
+every adventure,
+and every challenge.
+
+Today I only have one question...
+
+Will you make me the happiest person in the world?
+
+Will you be my girlfriend and continue writing this beautiful story with me?
+
+❤️ I Love You More Than Words Can Ever Say ❤️
+
+</p>
+
+<button class="yes" onclick="alert('❤️ You just made me the happiest person alive! I love you forever! ❤️')">
+YES ❤️
+</button>
+
+<button class="no" id="noBtn">
+No
+</button>
+
+</div>
+
+<script>
+
+const no=document.getElementById("noBtn");
+
+no.addEventListener("mouseover",()=>{
+
+no.style.top=Math.random()*80+"%";
+no.style.left=Math.random()*80+"%";
+
+});
+
+</script>
+
+</body>
+</html>
